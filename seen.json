@@ -1,6 +1,5 @@
 {
  "seen": {
-  "gold prices and silver prices": "2026-11-25T22:29:49.123378+00:00",
   "iran war": "2026-11-27T05:21:51.264723+00:00",
   "hackers breach air force": "2026-11-27T15:36:01.782328+00:00",
   "isl table": "2026-11-29T13:21:09.072956+00:00"
@@ -10,16 +9,6 @@
  ],
  "heartbeat": "2026-11-29",
  "wikidata": {
-  "আবহাওয়া": {
-   "at": "2026-11-23T01:58:22.130239+00:00",
-   "who": {
-    "name": "weather",
-    "about": "state of the atmosphere",
-    "wikis": 184,
-    "human": false,
-    "sport": false
-   }
-  },
   "is there a full moon tonight": {
    "at": "2026-11-23T22:37:53.344796+00:00",
    "who": null
