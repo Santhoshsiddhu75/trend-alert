@@ -1,9 +1,11 @@
 {
  "seen": {
-  "football carabao cup draw": "2026-12-18T02:17:26.942072+00:00"
+  "football carabao cup draw": "2026-12-18T02:17:26.942072+00:00",
+  "ruth langsford tribute mother": "2026-12-18T15:45:06.237233+00:00"
  },
  "sent": [
-  "2026-12-18T02:17:26.942072+00:00"
+  "2026-12-18T02:17:26.942072+00:00",
+  "2026-12-18T15:45:06.237233+00:00"
  ],
  "heartbeat": "2026-12-18",
  "wikidata": {
@@ -55,6 +57,10 @@
   },
   "football carabao cup draw": {
    "at": "2026-12-18T02:17:26.942072+00:00",
+   "who": null
+  },
+  "ruth langsford tribute mother": {
+   "at": "2026-12-18T15:45:06.237233+00:00",
    "who": null
   }
  }
