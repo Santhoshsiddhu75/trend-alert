@@ -133,6 +133,16 @@
   "david suchet ludwig christmas special": {
    "at": "2026-12-27T02:32:49.278596+00:00",
    "who": null
+  },
+  "janith liyanage": {
+   "at": "2026-12-27T16:38:02.096722+00:00",
+   "who": {
+    "name": "Janith Liyanage",
+    "about": "Sri Lankan cricketer",
+    "wikis": 6,
+    "human": true,
+    "sport": true
+   }
   }
  }
 }
