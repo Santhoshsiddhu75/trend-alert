@@ -5,22 +5,9 @@
   "cnn": "2026-12-28T08:04:37.059862+00:00",
   "bbc news": "2026-12-28T08:04:37.059862+00:00"
  },
- "sent": [
-  "2026-12-28T08:04:37.059862+00:00",
-  "2026-12-28T08:04:37.059862+00:00"
- ],
- "heartbeat": "2026-12-28",
+ "sent": [],
+ "heartbeat": "2026-12-29",
  "wikidata": {
-  "brad bird": {
-   "at": "2026-12-22T07:02:47.243684+00:00",
-   "who": {
-    "name": "Brad Bird",
-    "about": "American film director, animator, screenwriter and producer (born 1957)",
-    "wikis": 42,
-    "human": true,
-    "sport": false
-   }
-  },
   "sam neill": {
    "at": "2026-12-22T14:58:32.275164+00:00",
    "who": {
@@ -158,6 +145,20 @@
     "human": false,
     "sport": false
    }
+  },
+  "उत्तर प्रदेश": {
+   "at": "2026-12-29T10:01:36.073132+00:00",
+   "who": {
+    "name": "Uttar Pradesh",
+    "about": "state in northern India",
+    "wikis": 149,
+    "human": false,
+    "sport": false
+   }
+  },
+  "new covid variant pj 2.1": {
+   "at": "2026-12-29T10:01:36.073132+00:00",
+   "who": null
   }
  }
 }
