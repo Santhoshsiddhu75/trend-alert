@@ -1,6 +1,5 @@
 {
  "seen": {
-  "david suchet ludwig christmas special": "2026-12-27T02:32:49.278596+00:00",
   "cnn": "2026-12-28T08:04:37.059862+00:00",
   "bbc news": "2026-12-28T08:04:37.059862+00:00",
   "शाहरुख़ ख़ान": "2026-12-29T17:58:04.104742+00:00",
@@ -11,18 +10,8 @@
   "2026-12-30T11:51:18.985952+00:00",
   "2026-12-30T19:28:39.827343+00:00"
  ],
- "heartbeat": "2026-12-30",
+ "heartbeat": "2026-12-31",
  "wikidata": {
-  "hayden panettiere": {
-   "at": "2026-12-24T01:55:07.220096+00:00",
-   "who": {
-    "name": "Hayden Panettiere",
-    "about": "American actress and singer (1989–2026)",
-    "wikis": 70,
-    "human": true,
-    "sport": false
-   }
-  },
   "prince harry uk residency change": {
    "at": "2026-12-24T08:48:53.676000+00:00",
    "who": null
@@ -151,6 +140,16 @@
     "name": "New Year's Eve",
     "about": "2011 film by Garry Marshall",
     "wikis": 39,
+    "human": false,
+    "sport": false
+   }
+  },
+  "icici": {
+   "at": "2026-12-31T07:24:59.622503+00:00",
+   "who": {
+    "name": "ICICI Bank",
+    "about": "Indian multinational Bank",
+    "wikis": 34,
     "human": false,
     "sport": false
    }
