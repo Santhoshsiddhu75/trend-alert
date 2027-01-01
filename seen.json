@@ -3,10 +3,16 @@
   "शाहरुख़ ख़ान": "2026-12-29T17:58:04.104742+00:00",
   "dina ruiz": "2026-12-30T11:51:18.985952+00:00",
   "new year's eve": "2026-12-30T19:28:39.827343+00:00",
-  "colman domingo": "2027-01-01T02:43:04.284759+00:00"
+  "colman domingo": "2027-01-01T02:43:04.284759+00:00",
+  "michael reinstein": "2027-01-01T18:32:58.195371+00:00",
+  "दिल्ली": "2027-01-01T18:32:58.195371+00:00",
+  "maharashtra bank zero balance": "2027-01-01T18:32:58.195371+00:00"
  },
  "sent": [
-  "2027-01-01T02:43:04.284759+00:00"
+  "2027-01-01T02:43:04.284759+00:00",
+  "2027-01-01T18:32:58.195371+00:00",
+  "2027-01-01T18:32:58.195371+00:00",
+  "2027-01-01T18:32:58.195371+00:00"
  ],
  "heartbeat": "2027-01-01",
  "wikidata": {
@@ -137,6 +143,30 @@
     "human": true,
     "sport": false
    }
+  },
+  "michael reinstein": {
+   "at": "2027-01-01T18:32:58.195371+00:00",
+   "who": {
+    "name": "Michael Reinstein",
+    "about": "American businessman, lawyer and private equity executive",
+    "wikis": 2,
+    "human": true,
+    "sport": false
+   }
+  },
+  "दिल्ली": {
+   "at": "2027-01-01T18:32:58.195371+00:00",
+   "who": {
+    "name": "Delhi",
+    "about": "megacity and union territory of India",
+    "wikis": 207,
+    "human": false,
+    "sport": false
+   }
+  },
+  "maharashtra bank zero balance": {
+   "at": "2027-01-01T18:32:58.195371+00:00",
+   "who": null
   }
  }
 }
