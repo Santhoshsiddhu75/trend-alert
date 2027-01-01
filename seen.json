@@ -4,21 +4,14 @@
   "bbc news": "2026-12-28T08:04:37.059862+00:00",
   "शाहरुख़ ख़ान": "2026-12-29T17:58:04.104742+00:00",
   "dina ruiz": "2026-12-30T11:51:18.985952+00:00",
-  "new year's eve": "2026-12-30T19:28:39.827343+00:00"
+  "new year's eve": "2026-12-30T19:28:39.827343+00:00",
+  "colman domingo": "2027-01-01T02:43:04.284759+00:00"
  },
- "sent": [],
+ "sent": [
+  "2027-01-01T02:43:04.284759+00:00"
+ ],
  "heartbeat": "2026-12-31",
  "wikidata": {
-  "foxnews": {
-   "at": "2026-12-25T01:49:56.021381+00:00",
-   "who": {
-    "name": "Fox News",
-    "about": "American cable television news channel",
-    "wikis": 70,
-    "human": false,
-    "sport": false
-   }
-  },
   "मौसम": {
    "at": "2026-12-26T01:46:05.467017+00:00",
    "who": {
@@ -134,6 +127,16 @@
     "about": "Indian multinational Bank",
     "wikis": 34,
     "human": false,
+    "sport": false
+   }
+  },
+  "colman domingo": {
+   "at": "2027-01-01T02:43:04.284759+00:00",
+   "who": {
+    "name": "Colman Domingo",
+    "about": "American actor (born 1969)",
+    "wikis": 34,
+    "human": true,
     "sport": false
    }
   }
